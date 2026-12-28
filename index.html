@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#090b0d" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; connect-src 'self'"
+    />
+    <title>Project Buttons · Endfield Industry</title>
+    <link rel="icon" href="/favicon.svg" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="#/discover"
+          ><img width="44" height="44" src="/favicon.svg" alt="" /><span
+            >BUTTONS<small>ENDFIELD INDUSTRIES</small></span
+          ></a
+        >
+        <nav aria-label="Soundboard">
+          <a href="#/discover" data-icon="grid">Discover</a>
+          <a href="#/favourites" data-icon="star">Favourites <span id="count">0</span></a>
+        </nav>
+        <span id="source"></span>
+        <button
+          id="info"
+          data-icon="info"
+          aria-label="About Project Buttons"
+          title="About Project Buttons"
+        ></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="tools">
+        <h1>Discover</h1>
+        <label class="search" data-icon="search">
+          <input type="search" aria-label="Search sounds" placeholder="Search sounds…" maxlength="100" />
+          <kbd>/</kbd>
+        </label>
+        <div class="layout" role="group" aria-label="Layout">
+          <button data-icon="grid" aria-label="Grid view" title="Grid view" aria-pressed="true"></button>
+          <button
+            data-icon="list"
+            aria-label="List view"
+            title="List view"
+            aria-pressed="false"
+          ></button>
+        </div>
+      </div>
+      <p id="local" hidden>
+        Saved in this browser on this device. Clearing browser data removes your favourites.
+      </p>
+      <p id="notice" role="status"></p>
+      <section id="grid" aria-label="Sounds"></section>
+      <div id="message" role="status"></div>
+      <button id="more" hidden>Load more</button>
+      <noscript>Enable JavaScript to use the soundboard.</noscript>
+    </main>
+    <footer>
+      <div class="wrap">
+        <button id="stop" data-icon="stop">Stop all</button>
+        <div id="status" data-icon="wave"><span role="status">Nothing playing</span></div>
+        <div class="volume">
+          <button id="mute" aria-label="Mute" aria-pressed="false"></button>
+          <input type="range" min="0" max="100" value="30" aria-label="Master volume" />
+          <span id="percent">30%</span>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="about">
+      <button data-icon="close" aria-label="Close"></button>
+      <h2 id="about">Project Buttons</h2>
+      <p>An independent Endfield Industry project. Not affiliated with or endorsed by Myinstants.</p>
+      <p id="explanation"></p>
+      <p>
+        Press a switch to play or restart a sound. Up to three sounds can play at once. Press Escape to
+        stop all.
+      </p>
+      <p>
+        Favourites and volume stay in this browser on this device. Clearing browser data removes them.
+      </p>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
