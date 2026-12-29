@@ -1,6 +1,8 @@
 # Endfield Industry Project Buttons
 
-An English soundboard built with Vite, TypeScript, CSS and browser media APIs. The development build is a labelled test bench with locally generated signals. The release build shows a source-unavailable state while Myinstants authorisation is pending. See [provider review](docs/provider-compliance.md).
+> **Archived** — Development has ended. This repository preserves the local soundboard prototype and its tests. The project was archived before public release.
+
+An English soundboard built with Vite, TypeScript, CSS and browser media APIs. The development build uses locally generated test signals. The production build keeps external audio disabled.
 
 ## Local development
 
